@@ -10,6 +10,10 @@ I talk to agents all day. I type a request, I read the reply, I correct the part
 
 I think this phase ends. Agents will go headless.
 
+Many already are. Coding agents run in CI. Support agents work behind tickets. Research agents run on a schedule. The background checks I run for deliveries wake up, look, and usually say nothing.
+
+The shift is about the default. Today the main way people meet an agent is still a chat window, and the human starts each run. Headless becomes the norm when events start the run, mandates replace repeated prompts, and chat is reserved for approvals and judgement.
+
 By headless I mean something specific. The agent runs without a window open. An event wakes it. It does the work, writes down what it did, and asks me a question only when the next step needs my judgement.
 
 ## why chat came first
@@ -49,3 +53,5 @@ Some work improves when I argue with it. Writing is the clearest case for me. In
 So chat does not vanish. It shrinks to the places where judgement is the product. Approvals. Diffs I need to read. A draft I need to push against. Everything else can run in the background, provided the mandate is clear and the receipts are honest.
 
 We learned to trust agents by talking to them. I expect we will run them the way we run every other piece of infrastructure. Give them a trigger, a mandate and a log. Then get out of the way and read the exceptions.
+
+Agents are already headless at the edges. They will become headless at the centre.
